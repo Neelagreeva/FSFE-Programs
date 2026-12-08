@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Student List</h2>
+<ul id="students">
+    <li>Ravi</li>
+    <li>Sita</li>
+    <li>Kumar</li>
+    <li>Priya</li>
+</ul>
+<p id="result"></p>
+<script>
+document.getElementById("students")
+.addEventListener("click", function(event) {
+    if (event.target.tagName === "LI") {
+        document.getElementById("result").textContent =
+        "Selected Student: " + event.target.textContent;
+    }
+});
+
+</script>
+</body>
+</html>

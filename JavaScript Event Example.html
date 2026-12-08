@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1> Event Example <h1>
+<h2>Student Login</h2>
+<input type="text" id="name"
+placeholder="Enter Student Name">
+
+<button id="btn">Login</button>
+<p id="result"></p>
+<script>
+document.getElementById("btn")
+.addEventListener("click", function() {
+    let name = document.getElementById("name").value;
+    document.getElementById("result").textContent =
+    "Welcome " + name;
+});
+</script>
+</body>
+</html>

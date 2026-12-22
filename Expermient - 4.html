@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Module 2 - CSS Engineering</title>
+<style>
+:root { --bg: #f5f7fb; --card: #ffffff; --accent: #2563eb; --text: #111827; }
+body { font-family: Arial, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 20px; }
+header { background: var(--card); padding: 15px 20px; border-left: 5px solid var(--accent); margin-bottom: 20px; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+.card { background: var(--card); padding: 15px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+<h2>M2: Advanced CSS & Responsive Design</h2>
+<p>Maps to CO2</p>
+</header>
+<main class="grid">
+<div class="card"><strong>Box Model & Cascade:</strong> Specificity, inheritance, and spacing.</div>
+<div class="card"><strong>Flexbox & CSS Grid:</strong> 1D and 2D responsive layouts.</div>
+<div class="card"><strong>Responsive Units:</strong> rem, em, vw/vh, clamp(), and media queries.</div>
+<div class="card"><strong>Modern CSS & Tokens:</strong> CSS variables, dark mode, and performance.</div>
+</main>
+</body>
+</html>
